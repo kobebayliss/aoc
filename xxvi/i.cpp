@@ -8,7 +8,7 @@ int main() {
 	std::ifstream file("i_input.txt");
 	std::string line;
 	while (std::getline(file, line)) {
-		int id = std::stoull(line);
+		int id = std::stoi(line);
 		auto it = freq_table.find(id);
 		if (it == freq_table.end()) {
 			freq_table.insert({id, 1});
